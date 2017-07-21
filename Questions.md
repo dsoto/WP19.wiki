@@ -18,13 +18,13 @@
 # What electricity and service do the grids supply?
 
 - [x] What is the average daily electricity use in kWh per household in these villages?
-- [] What is the average daily electricity use in kWh per capita?
-- Are the distributions wide or narrow?
-- What is the variation in daily electricity use?
-- What are the causes of this variation?
-- What SE4ALL tier does this access fall into?  Are they different for grid and microgrid?
-- How do these consumption rates compare to Indonesia?
-- How do these consumption rates compare to other countries?
+- [ ] What is the average daily electricity use in kWh per capita?
+- [ ] Are the distributions wide or narrow?
+- [ ] What is the variation in daily electricity use?
+- [ ] What are the causes of this variation?
+- [ ] What SE4ALL tier does this access fall into?  Are they different for grid and microgrid?
+- [ ] How do these consumption rates compare to Indonesia?
+- [ ] How do these consumption rates compare to other countries?
 
 # What is the character of the customer load?
 
