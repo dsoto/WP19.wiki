@@ -6,12 +6,12 @@
 
 # How reliable are the microgrids?
 
-- [ ] How can we create a SAIDI measurement for evening-only microgrids?
 - [x] How many hours per day are the microgrids available?
+- [x] What is the probability of grid availability per hour?
+- [x] What is the cumulative probability of a certain number of service hours each day?
 - [ ] How much does the microgrid performance deviate from the promised schedule?
 - [ ] What are the form of the interruptions?  Early start, late end?
-- [x] What is the probability of grid availability per hour?
-- [ ] What is the cumulative probability of a certain number of service hours each day?
+- [ ] How can we create a SAIDI measurement for evening-only microgrids?
 - [ ] Can we estimate the microgrid consumption if the grid were more reliable?
 - [ ] Does the lack of electricity predictability reduce consumer ability to use energy?
 - [ ] Can we infer a latent electricity demand from the microgrid that is unmet?
@@ -20,7 +20,6 @@
 
 - [x] What is the average daily electricity use in kWh per household in these villages?
 - [ ] What is the average daily electricity use in kWh per capita?
-- [ ] Are the distributions wide or narrow?
 - [ ] What is the variation in daily electricity use?
 - [ ] What are the causes of this variation?
 - [ ] What SE4ALL tier does this access fall into?  Are they different for grid and microgrid?
@@ -29,9 +28,9 @@
 
 # What is the character of the customer load?
 
+- [ ] What is the hourly profile for times when electricity is being delivered?
 - [ ] What is the load factor for the grids during operation?
 - [ ] Does this load factor point to a difficulty in servicing?
-- [ ] What is the hourly profile for times when electricity is being delivered?
 - [ ] Does the microgrid load vary over the course of the evening?
 - [ ] Does an inverter deal with low load factor more economically than a diesel generator?
 - [ ] What are the implications of a low load factor?
