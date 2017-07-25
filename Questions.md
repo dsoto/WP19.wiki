@@ -28,7 +28,7 @@
 
 # What is the character of the customer load?
 
-- [ ] What is the hourly profile for times when electricity is being delivered?
+- [ ] What is the hourly power profile for times when electricity is being delivered?
 - [ ] What is the load factor for the grids during operation?
 - [ ] Does this load factor point to a difficulty in servicing?
 - [ ] Does the microgrid load vary over the course of the evening?
