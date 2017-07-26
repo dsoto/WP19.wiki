@@ -30,6 +30,8 @@
 
 - [ ] What is the hourly power profile for times when electricity is being delivered?
 - [ ] What is the load factor for the grids during operation?
+- [ ] Is the peak and average load well matched to the microgrid gensets?
+- [ ] What heat rate penalty do we think the microgrids are experiencing due to load below nominal rating?
 - [ ] Does this load factor point to a difficulty in servicing?
 - [ ] Does the microgrid load vary over the course of the evening?
 - [ ] Does an inverter deal with low load factor more economically than a diesel generator?
